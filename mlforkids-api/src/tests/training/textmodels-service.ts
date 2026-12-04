@@ -136,17 +136,35 @@ import * as textservice from '../../lib/training/textservice';
     it('should give a duplicate request the training in progress', async () => {
         const project = await createCloudProject();
 
-        const [ first, second ] = await Promise.all([
-            textmodels.trainClassifier(project),
-            textmodels.trainClassifier(project),
-        ]);
-        const third = await textmodels.trainClassifier(project);
+        // the training isn't stored until the third request has been
+        //  answered, so that it is still in progress however quickly
+        //  the service trains it
+        let finishTraining = () => {};
+        const finished = new Promise<void>((resolve) => { finishTraining = resolve; });
+        const finishStub = sinon.stub(store, 'finishTextServiceTraining').callsFake(async (...args) => {
+            await finished;
+            return finishStub.wrappedMethod(...args);
+        });
 
-        assert.strictEqual(second.id, first.id);
-        assert.strictEqual(third.id, first.id);
-        assert.strictEqual(third.status, 'Training');
+        try {
+            const [ first, second ] = await Promise.all([
+                textmodels.trainClassifier(project),
+                textmodels.trainClassifier(project),
+            ]);
+            const third = await textmodels.trainClassifier(project);
 
-        await textmodels.waitForTrainings();
+            assert.strictEqual(second.id, first.id);
+            assert.strictEqual(third.id, first.id);
+            assert.strictEqual(third.status, 'Training');
+
+            finishTraining();
+            await textmodels.waitForTrainings();
+        }
+        finally {
+            finishTraining();
+            finishStub.restore();
+        }
+
         assert(trainSpy.calledOnce);
         assert.strictEqual((await getModel(project.id)).status, 'Available');
     });

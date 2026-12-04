@@ -97,7 +97,7 @@ describe('REST API - text service models', () => {
             return Promise.resolve({ modelid, head : headFor(modelid) });
         });
         classifyStub.reset();
-        classifyStub.resolves({ classes : CLASSES, outcome : 'ok' });
+        classifyStub.resolves(CLASSES);
     });
     afterEach(async () => {
         // don't leave trainings running into the next test
@@ -148,10 +148,10 @@ describe('REST API - text service models', () => {
     }
 
     function busy(retryAfterMs: number): textservice.TextServiceTrainingError {
-        return new textservice.TextServiceTrainingError(textmodels.ERROR_MESSAGES.SERVICE_BUSY, 'busy', true, retryAfterMs);
+        return new textservice.TextServiceTrainingError(textmodels.ERROR_MESSAGES.SERVICE_BUSY, true, retryAfterMs);
     }
     function failure(message: string): textservice.TextServiceTrainingError {
-        return new textservice.TextServiceTrainingError(message, 'other', false);
+        return new textservice.TextServiceTrainingError(message, false);
     }
 
     // trainings started by deferredTraining that haven't finished
