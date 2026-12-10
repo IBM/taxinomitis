@@ -1085,6 +1085,9 @@
             "URL": "oMLX server URL",
             "FINDMODELS": "Find models",
             "MODEL": "Choose a model",
+            "CONTEXTWINDOW": "Context window size",
+            "CONTEXTWINDOW_TOKENS": "tokens",
+            "CONTEXTWINDOW_UNAVAILABLE": "The server did not report a context size for this model.",
             "CONNECTING": "Connecting to the oMLX server...",
             "ACCESS": "Ask your teacher for the server's LAN URL. The oMLX server must listen on the school network, allow unauthenticated inference and browser access (CORS). If this page uses HTTPS, the oMLX URL must also use HTTPS."
         },

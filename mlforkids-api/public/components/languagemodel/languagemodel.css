@@ -227,6 +227,30 @@
     color: #555;
 }
 
+.languagemodelpage .modelstep.remote-context-window {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1em;
+}
+
+.languagemodelpage .remote-context-window .stepheading {
+    margin-bottom: 0;
+}
+
+.languagemodelpage .remote-context-window-value {
+    font-weight: bold;
+    text-align: right;
+}
+
+.languagemodelpage .remote-context-window-value.unavailable {
+    color: #555;
+    font-style: italic;
+    font-weight: normal;
+}
+
 .languagemodelpage .modelstep .steprow .rowitem .contextinset {
     margin: 1em;
     padding: 1em;

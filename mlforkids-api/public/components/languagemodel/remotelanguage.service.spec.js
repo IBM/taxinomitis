@@ -35,7 +35,10 @@ describe('remoteLanguageModelService', function () {
         $window.fetch.and.returnValue(Promise.resolve({
             ok : true,
             json : function () {
-                return Promise.resolve({ data : [ { id : 'school-model' }, { id : 'another-model' } ] });
+                return Promise.resolve({ data : [
+                    { id : 'school-model', max_model_len : 32768 },
+                    { id : 'another-model' }
+                ] });
             }
         }));
 
@@ -45,7 +48,7 @@ describe('remoteLanguageModelService', function () {
         expect($window.fetch.calls.mostRecent().args[1].credentials).toBe('omit');
         expect(result).toEqual({
             apiBaseUrl : 'http://teacher-laptop:8000/v1',
-            models : [ { id : 'school-model' }, { id : 'another-model' } ]
+            models : [ { id : 'school-model', contextWindow : 32768 }, { id : 'another-model' } ]
         });
     });
 

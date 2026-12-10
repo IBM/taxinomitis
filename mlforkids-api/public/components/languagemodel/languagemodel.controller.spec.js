@@ -171,6 +171,10 @@ describe('LanguageModelController', function () {
         });
 
         it('restores a configured remote model without loading WebLLM', function () {
+            remoteLanguageModelServiceMock.getModels.and.returnValue($q.resolve({
+                apiBaseUrl : 'http://teacher-laptop:8000/v1',
+                models : [ { id : 'school-model', contextWindow : 32768 } ]
+            }));
             createReadyController(baseProject({
                 modeltype : 'remote',
                 remote : { url : 'http://teacher-laptop:8000/v1', model : 'school-model' }
@@ -178,6 +182,7 @@ describe('LanguageModelController', function () {
 
             expect($scope.phase).toBe($scope.PHASES.REMOTE.READY);
             expect($scope.project.remote.model).toBe('school-model');
+            expect($scope.remoteContextWindow).toBe(32768);
             expect(utilServiceMock.loadWebLlmProjectSupport).not.toHaveBeenCalled();
         });
 
@@ -501,6 +506,10 @@ describe('LanguageModelController', function () {
         });
 
         it('discovers the models exposed by an oMLX URL and selects the only model', function () {
+            remoteLanguageModelServiceMock.getModels.and.returnValue($q.resolve({
+                apiBaseUrl : 'http://teacher-laptop:8000/v1',
+                models : [ { id : 'school-model', contextWindow : 32768 } ]
+            }));
             var project = baseProject({
                 modeltype : 'remote',
                 remote : { url : 'http://teacher-laptop:8000', model : '' }
@@ -513,7 +522,8 @@ describe('LanguageModelController', function () {
             expect(remoteLanguageModelServiceMock.getModels).toHaveBeenCalledWith('http://teacher-laptop:8000');
             expect($scope.project.remote.url).toBe('http://teacher-laptop:8000/v1');
             expect($scope.project.remote.model).toBe('school-model');
-            expect($scope.remoteModels).toEqual([ { id : 'school-model' } ]);
+            expect($scope.remoteModels).toEqual([ { id : 'school-model', contextWindow : 32768 } ]);
+            expect($scope.remoteContextWindow).toBe(32768);
             expect($scope.remoteConnecting).toBe(false);
         });
 
@@ -561,6 +571,10 @@ describe('LanguageModelController', function () {
         });
 
         it('clicks through the real remote wizard template from discovery to ready', inject(function ($compile, $templateCache) {
+            remoteLanguageModelServiceMock.getModels.and.returnValue($q.resolve({
+                apiBaseUrl : 'http://teacher-laptop:8000/v1',
+                models : [ { id : 'school-model', contextWindow : 32768 } ]
+            }));
             var project = baseProject({
                 modeltype : 'remote', storage : 'local', type : 'language',
                 remote : { url : '', model : '' }
@@ -587,6 +601,10 @@ describe('LanguageModelController', function () {
                 digestTwice();
                 expect($scope.project.remote.model).toBe('school-model');
                 expect(element[0].querySelector('#remote-model-select')).not.toBeNull();
+                var contextWindowBox = element[0].querySelector('.remote-context-window');
+                expect(contextWindowBox).not.toBeNull();
+                expect(contextWindowBox.querySelector('.remote-context-window-value').textContent).toContain('32,768');
+                expect(contextWindowBox.querySelector('button')).toBeNull();
 
                 element[0].querySelector('[ng-click="initRemoteModelTemperature()"]').click();
                 digestTwice();

@@ -84,7 +84,13 @@
                 .then((payload) => {
                     const models = (payload && Array.isArray(payload.data) ? payload.data : [])
                         .filter((model) => model && typeof model.id === 'string' && model.id.length > 0)
-                        .map((model) => ({ id : model.id }));
+                        .map((model) => {
+                            const modelDetails = { id : model.id };
+                            if (Number.isSafeInteger(model.max_model_len) && model.max_model_len > 0) {
+                                modelDetails.contextWindow = model.max_model_len;
+                            }
+                            return modelDetails;
+                        });
 
                     if (models.length === 0) {
                         throw new Error('The oMLX server did not report any available models.');

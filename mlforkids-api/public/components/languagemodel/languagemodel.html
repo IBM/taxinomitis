@@ -121,6 +121,17 @@
             </div>
         </div>
 
+        <div class="modelstep remote-context-window" ng-if="project.remote.model" role="status" aria-live="polite">
+            <div class="stepheading" translate="LANGUAGEMODEL.REMOTE.CONTEXTWINDOW"></div>
+            <div class="remote-context-window-value" ng-if="remoteContextWindow">
+                {{ remoteContextWindow | number }} <span translate="LANGUAGEMODEL.REMOTE.CONTEXTWINDOW_TOKENS"></span>
+            </div>
+            <div class="remote-context-window-value unavailable" ng-if="!remoteContextWindow && !remoteConnecting"
+                translate="LANGUAGEMODEL.REMOTE.CONTEXTWINDOW_UNAVAILABLE"></div>
+            <div class="remote-context-window-value" ng-if="!remoteContextWindow && remoteConnecting"
+                translate="LANGUAGEMODEL.REMOTE.CONNECTING"></div>
+        </div>
+
         <div class="modelstep" ng-if="phase === PHASES.REMOTE.TEMPERATURE || phase === PHASES.REMOTE.RAGCONTEXT || phase === PHASES.REMOTE.READY">
             <div class="resetlink" ng-if="phase === PHASES.REMOTE.READY" ng-click="review(PHASES.REMOTE.TEMPERATURE)" translate="LANGUAGEMODEL.REVIEW"></div>
             <div class="steprow">

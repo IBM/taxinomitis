@@ -108,6 +108,7 @@
         $scope.reconfiguring = false;
         $scope.generatedmessages = [];
         $scope.remoteModels = [];
+        $scope.remoteContextWindow = undefined;
         $scope.remoteConnecting = false;
         let remoteModelsRequestId = 0;
         let remoteAbortController;
@@ -217,6 +218,12 @@
             })
             .then(() => {
                 $scope.loading = false;
+                if ($scope.project.modeltype === 'remote' && $scope.project.remote.url && $scope.project.remote.model) {
+                    // Refresh the selected model's reported context window when
+                    // restoring a saved remote model, so the read-only display
+                    // reflects the server's current settings.
+                    $scope.findRemoteModels(true);
+                }
             })
             .catch((err) => {
                 loggerService.error('[ml4klanguage] init error', err);
@@ -405,15 +412,22 @@
             remoteModelsRequestId++;
             $scope.remoteConnecting = false;
             $scope.remoteModels = [];
+            $scope.remoteContextWindow = undefined;
             $scope.project.remote.model = '';
             $scope.resetContextWindow();
             $scope.phase = $scope.PHASES.REMOTE.MODEL;
         };
 
         $scope.remoteModelChanged = function () {
+            updateRemoteContextWindow();
             $scope.resetContextWindow();
             $scope.phase = $scope.PHASES.REMOTE.MODEL;
         };
+
+        function updateRemoteContextWindow() {
+            const selectedModel = $scope.remoteModels.find((model) => model.id === $scope.project.remote.model);
+            $scope.remoteContextWindow = selectedModel ? selectedModel.contextWindow : undefined;
+        }
 
         $scope.initRemoteModelTemperature = function () {
             $scope.phase = $scope.PHASES.REMOTE.TEMPERATURE;
@@ -423,13 +437,14 @@
             $scope.phase = $scope.PHASES.REMOTE.RAGCONTEXT;
         };
 
-        $scope.findRemoteModels = function () {
+        $scope.findRemoteModels = function (suppressErrors) {
             if ($scope.remoteConnecting || $scope.loading || !$scope.project.remote.url) {
                 return;
             }
 
             $scope.remoteConnecting = true;
             $scope.remoteModels = [];
+            $scope.remoteContextWindow = undefined;
             const requestId = ++remoteModelsRequestId;
             const serverUrl = $scope.project.remote.url;
             const previouslySelectedModel = $scope.project.remote.model;
@@ -453,13 +468,16 @@
                     else {
                         $scope.project.remote.model = '';
                     }
+                    updateRemoteContextWindow();
                 })
                 .catch((err) => {
                     if (requestId !== remoteModelsRequestId) {
                         return;
                     }
                     loggerService.error('[ml4klanguage] Failed to connect to remote model server', err);
-                    displayAlert('errors', 400, err);
+                    if (!suppressErrors) {
+                        displayAlert('errors', 400, err);
+                    }
                 })
                 .finally(() => {
                     if (requestId === remoteModelsRequestId) {
