@@ -300,8 +300,7 @@
                 'height': inputDataHeight,
                 'dominant-anchor': 'middle',
                 'text-anchor': 'middle',
-                'style': 'overflow:visible',
-                'class': 'additionalnndiagramelement'
+                'class': 'additionalnndiagramelement nnoverflowvisible'
             }, inputDataNode.parentNode);
 
             var exampleText = createSvgElement(NS_HTML, 'div', {
@@ -337,8 +336,7 @@
                 'height': outputDataHeight,
                 'dominant-anchor': 'middle',
                 'text-anchor': 'middle',
-                'style': 'overflow:visible',
-                'class': 'additionalnndiagramelement'
+                'class': 'additionalnndiagramelement nnoverflowvisible'
             }, topOutputDataNode.parentNode);
 
             createSvgElement(NS_HTML, 'div', {
@@ -501,8 +499,7 @@
                 'height' : 70,
                 'dominant-anchor' : 'text-top',
                 'text-anchor' : 'start',
-                'style' : 'overflow: visible',
-                'class' : 'additionalnndiagramelement'
+                'class' : 'additionalnndiagramelement nnoverflowvisible'
             }, mynode.parentNode);
             createSvgElement(NS_HTML, 'div', {
                 'id' : ID_PREFIX + ELEMENT_IDS.ANNOTATION + nodeid,

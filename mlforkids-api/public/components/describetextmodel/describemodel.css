@@ -160,3 +160,7 @@
 .nn-table-spacer-medium {
     font-size: 0.25em;
 }
+
+foreignObject.nnoverflowvisible {
+    overflow: visible;
+}
