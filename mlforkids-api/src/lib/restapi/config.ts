@@ -104,7 +104,7 @@ export const CSP_DIRECTIVES: Record<string, string[]> = {
         'https://sentry.io',
         // used for small language models
         'https://huggingface.co',
-        'https://cas-bridge.xethub.hf.co',
+        'https://*.hf.co',
         'https://raw.githubusercontent.com',
         // used for accessing iTunes from Scratch
         'https://itunes.apple.com',
