@@ -168,7 +168,7 @@
   "overrides": {
     "axios": "1.21.1",
     "fast-xml-parser": "5.12.1",
-    "minimatch@10": "11.0.8",
+    "minimatch@10": "11.0.13",
     "glob@13": "14.0.7"
   },
   "allowScripts": {
