@@ -18,6 +18,8 @@ export const CSP_DIRECTIVES: Record<string, string[]> = {
         // Angular UI Router adds empty style="" attribute to ui-view elements
         // This hash allows only empty inline styles (sha256 of empty string)
         "'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU='",
+        // include the first 40 chars of blocked inline styles in CSP reports
+        "'report-sample'",
     ],
     scriptSrc: ["'self'", 'blob:',
         // TODO : https://github.com/IBM/taxinomitis/issues/346 should remove this
