@@ -1907,7 +1907,7 @@
             "LINK_TO_APIKEYS_GUIDE": "إذا لم تكن متأكدًا من أين يمكن الحصول عليها ، فقم بتحميل <a href='/apikeys-guide'>الدليل خطوة بخطوة</a>",
             "NOTAUTHORISED": "غير مصرح لك بالوصول إلى مفاتيح Watson API التي يستخدمها صفك.",
             "MANAGEDCLASS": " مفاتيح واجهة برمجة التطبيقات API التي يستخدمها صفك تتم إدارتها لك.",
-            "HELP_STEPBYSTEP_GUIDE": "إذا لم تكن متأكدًا مما يجب فعله هنا ، فالرجاء اتباع<a href='/apikeys-guide'> الدليل خطوة بخطوة</a>. إذا كنت تريد أي مساعدة ، فيرجى<strong> <a style='cursor: pointer;' href='/help'>الاتصال بنا</a></strong>.",
+            "HELP_STEPBYSTEP_GUIDE": "إذا لم تكن متأكدًا مما يجب فعله هنا ، فالرجاء اتباع<a href='/apikeys-guide'> الدليل خطوة بخطوة</a>. إذا كنت تريد أي مساعدة ، فيرجى<strong> <a href='/help'>الاتصال بنا</a></strong>.",
             "INTRO_WATSONASSISTANT": " نماذج تعلم الآلة التدريبية لمشاريع<span class='mlprojecttype'>نصوص</span> تستخدم<a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'> Watson Assistant</a>",
             "INTRO_NUMBERS": " نماذج تعلم الآلة التدريبية لمشاريع <span class='mlprojecttype'>الأرقام</span> <strong>لا </strong>تتطلب أي مفاتيح واجهة برمجة التطبيقات API",
             "INTRO_SOUNDS": " نماذج تعلم الآلة التدريبية لمشاريع <span class='mlprojecttype'>الأصوات</span> <strong>لا </strong>تتطلب أي مفاتيح واجهة برمجة التطبيقات API",

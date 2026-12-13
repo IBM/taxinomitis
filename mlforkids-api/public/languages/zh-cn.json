@@ -1906,7 +1906,7 @@
             "LINK_TO_APIKEYS_GUIDE": "If you're not sure where to get them, download the <a href='/apikeys-guide'>step-by-step guide</a>",
             "NOTAUTHORISED": "您无权访问您班级使用的Watson API密钥。",
             "MANAGEDCLASS": "您的班级使用的API密钥正在为您管理。",
-            "HELP_STEPBYSTEP_GUIDE": "如果您不确定该怎么做,请按照 <a href='/apikeys-guide'> 分步指南 </a>。如果您需要任何帮助,请<strong> <a style ='cursor: pointer;' href='/help'>取消联系</a> </strong>。",
+            "HELP_STEPBYSTEP_GUIDE": "如果您不确定该怎么做,请按照 <a href='/apikeys-guide'> 分步指南 </a>。如果您需要任何帮助,请<strong> <a href='/help'>取消联系</a> </strong>。",
             "INTRO_WATSONASSISTANT": " <span class ='mlprojecttype'> text </ span>项目的训练机器学习模型使用<a class='mlprojecttype' href ='https://www.ibm.com/watson/services/conversation'> Watson Assistant </a> ",
             "INTRO_NUMBERS": "Training machine learning models for <span class='mlprojecttype'>numbers</span> projects does <strong>not</strong> require any API keys",
             "INTRO_SOUNDS": "Training machine learning models for <span class='mlprojecttype'>sound</span> projects does <strong>not</strong> require any API keys",

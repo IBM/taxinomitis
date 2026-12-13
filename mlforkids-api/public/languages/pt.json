@@ -1960,7 +1960,7 @@
             "NOTAUTHORISED": "Não estás autorizado a aceder às chaves API Watson utilizadas pela tua turma.",
             "MANAGEDCLASS": "As Chaves API utilizadas pela tua turma são geridas por ti.",
 
-            "HELP_STEPBYSTEP_GUIDE": "Se não tiveres a certeza do que fazer aqui, segue o <a href='/apikeys-guide'>guia passo a passo</a>. Se precisares de ajuda, <strong><a style='cursor: pointer;' href='/help'>entra em contacto comigo</a></strong> por favor.",
+            "HELP_STEPBYSTEP_GUIDE": "Se não tiveres a certeza do que fazer aqui, segue o <a href='/apikeys-guide'>guia passo a passo</a>. Se precisares de ajuda, <strong><a href='/help'>entra em contacto comigo</a></strong> por favor.",
 
             "INTRO_WATSONASSISTANT": "O treino de modelos de machine learning para projetos de <span class='mlprojecttype'>texto</span> utiliza o <a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'>watsonx Assistant</a>",
             "INTRO_NUMBERS": "O treino de modelos de machine learning para projetos com <span class='mlprojecttype'>números</span> <strong>não</strong> requer nenhuma chave API",

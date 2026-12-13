@@ -1890,7 +1890,7 @@
       "LINK_TO_APIKEYS_GUIDE": "اگر مطمئن نیستید از کجا آنها را تهیه کنید، <a href='/apikeys-guide'> راهنمای گام به گام </a> را دانلود کنید",
       "NOTAUTHORISED": "شما مجاز به دسترسی به کلیدهای  API واتسون استفاده شده توسط کلاس خود نیستید.",
       "MANAGEDCLASS": "کلیدهای API مورد استفاده کلاس شما برای شما مدیریت می شوند.",
-      "HELP_STEPBYSTEP_GUIDE": "اگر نمی‌دانید در اینجاچه کاری انجام دهید، لطفاً <a href='/apikeys-guide'> راهنمای گام به گام </a>دنبال کنید اگر کمکی می خواهید، لطفا <strong><a style='cursor: pointer;' href='/help'> تماس بگیرید </a></strong>.",
+      "HELP_STEPBYSTEP_GUIDE": "اگر نمی‌دانید در اینجاچه کاری انجام دهید، لطفاً <a href='/apikeys-guide'> راهنمای گام به گام </a>دنبال کنید اگر کمکی می خواهید، لطفا <strong><a href='/help'> تماس بگیرید </a></strong>.",
       "INTRO_WATSONASSISTANT": "آموزش مدل‌های یادگیری ماشین برای پروژه‌های <span class='mlprojecttype'>متنی</span> از <a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'>watsonx Assistant</a> استفاده می‌کند.",
       "INTRO_NUMBERS": "آموزش مدل‌های یادگیری ماشین برای پروژه‌های <span class='mlprojecttype'>عدد</span> به <strong>هیچ</strong> کلید API نیاز ندارد.",
       "INTRO_SOUNDS": "آموزش مدل‌های یادگیری ماشین برای پروژه‌های <span class='mlprojecttype'> صدا </span> <strong> به هیچ کلید API نیازی ندارد.</strong>",

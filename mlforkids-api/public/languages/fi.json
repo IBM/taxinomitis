@@ -1961,7 +1961,7 @@
             "NOTAUTHORISED": "Sinulla ei ole oikeutta käyttää luokkasi Watson API -avaimia.",
             "MANAGEDCLASS": "Luokkasi käyttämät API-avaimet hallinnoidaan puolestasi.",
 
-            "HELP_STEPBYSTEP_GUIDE": "Jos et ole varma, mitä tässä pitäisi tehdä, seuraa <a href='/apikeys-guide'> vaiheittaisia ohjeita </a>. Jos tarvitset apua, <strong><a style='cursor: pointer;' href='/help'>ota yhteyttä</a></strong>.",
+            "HELP_STEPBYSTEP_GUIDE": "Jos et ole varma, mitä tässä pitäisi tehdä, seuraa <a href='/apikeys-guide'> vaiheittaisia ohjeita </a>. Jos tarvitset apua, <strong><a href='/help'>ota yhteyttä</a></strong>.",
 
             "INTRO_WATSONASSISTANT": "<span class='mlprojecttype'>Teksti</span>projektien koneoppimismallien opettamiseen käytetään <a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'>watsonx Assistantia</a>",
             "INTRO_NUMBERS": "<span class='mlprojecttype'>Numero</span>projektien koneoppimismallien opettaminen <strong>ei</strong> vaadi API-avaimia",

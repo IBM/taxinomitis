@@ -111,6 +111,8 @@ export const CSP_DIRECTIVES: Record<string, string[]> = {
         'https://machinelearningforkids.co.uk',
         // used for CloudFlare Turnstile (captcha)
         'https://challenges.cloudflare.com',
+        // used for a language model tool
+        'https://api.open-meteo.com',
     ].concat(env.getNumbersServiceHostUrls()), // used for numbers service
     trustedTypes: [
         // used by Auth0
@@ -134,6 +136,8 @@ if (deployment.isProdDeployment() && process.env.CLOUDFLARE_TURNSTILE_SECRET_KEY
 
 function removeFrameBlockingHeaders(req: express.Request, res: express.Response, next: express.NextFunction): void {
     res.removeHeader('x-frame-options');
+    res.removeHeader('content-security-policy');
+    res.removeHeader('content-security-policy-report-only');
     next();
 }
 

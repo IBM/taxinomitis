@@ -124,13 +124,10 @@
                 var svghost = document.getElementById('mlforkidsmodelvizimghost');
                 svghost.appendChild(svgcontainer);
 
-                // modify the visualization to add some custom styles needed for highlighting
+                // modify the visualization so it can be resized
                 var svgroot = svgcontainer.getElementsByTagName('svg')[0];
                 svgroot.removeAttribute('width');
                 svgroot.removeAttribute('height');
-                var styleElement = document.createElement("style");
-                styleElement.textContent = ".nothighlighted { opacity: 0.25; } .highlighted { opacity: 1; } .highlighted.node path { stroke-width: 3; }";
-                svgroot.insertBefore(styleElement, svgroot.firstChild);
             }, 0);
         }
 

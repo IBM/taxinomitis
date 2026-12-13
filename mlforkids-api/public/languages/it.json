@@ -1906,7 +1906,7 @@
             "LINK_TO_APIKEYS_GUIDE": "If you're not sure where to get them, download the <a href='/apikeys-guide'>step-by-step guide</a>",
             "NOTAUTHORISED": "Non sei autorizzato ad accedere alle Watson API keys utilizzate dalla tua classe.",
             "MANAGEDCLASS": "Le API Keys utilizzate dalla tua classe vengono gestite per te.",
-            "HELP_STEPBYSTEP_GUIDE": "Se non sei sicuro di cosa fare qui, segui la <a href='https://github.com/IBM/taxinomitis-docs/raw/master/docs/pdf/machinelearningforkids-apikeys.pdf'> guida dettagliata </a>. Se desideri aiuto, <strong><a style='cursor: pointer;' ui-sref='help'>mettiti in contatto</a></strong>.",
+            "HELP_STEPBYSTEP_GUIDE": "Se non sei sicuro di cosa fare qui, segui la <a href='https://github.com/IBM/taxinomitis-docs/raw/master/docs/pdf/machinelearningforkids-apikeys.pdf'> guida dettagliata </a>. Se desideri aiuto, <strong><a href='/help'>mettiti in contatto</a></strong>.",
             "INTRO_WATSONASSISTANT": "L'addestramento di modelli di machine learning per i progetti di <span class='mlprojecttype'>testo</span> utilizza <a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'>watsonx Assistant</a>",
             "INTRO_NUMBERS": "Training machine learning models for <span class='mlprojecttype'>numbers</span> projects does <strong>not</strong> require any API keys",
             "INTRO_SOUNDS": "Training machine learning models for <span class='mlprojecttype'>sound</span> projects does <strong>not</strong> require any API keys",

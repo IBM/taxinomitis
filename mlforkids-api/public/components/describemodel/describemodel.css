@@ -83,3 +83,13 @@
     font-size: 0.6em;
     color: #666;
 }
+
+#mlforkidsmodelvizimg .nothighlighted {
+    opacity: 0.25;
+}
+#mlforkidsmodelvizimg .highlighted {
+    opacity: 1;
+}
+#mlforkidsmodelvizimg .highlighted.node path {
+    stroke-width: 3;
+}

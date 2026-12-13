@@ -1907,7 +1907,7 @@
             "LINK_TO_APIKEYS_GUIDE": "If you're not sure where to get them, download the <a href='/apikeys-guide'>step-by-step guide</a>",
             "NOTAUTHORISED": "No estás autorizado para accede a las Watson API keys classed tu clase.",
             "MANAGEDCLASS": "Las API Keys de tu clase están son administradas para tí.",
-            "HELP_STEPBYSTEP_GUIDE": "Si no estás seguro de qué hacer aquí, <a href='/apikeys-guide'> sigue la guía paso a a paso en </a>.  Si necesitas ayuda, por favor, <strong><a style='cursor: pointer;' href='/help'>contacta con nosotros</a></strong>.",
+            "HELP_STEPBYSTEP_GUIDE": "Si no estás seguro de qué hacer aquí, <a href='/apikeys-guide'> sigue la guía paso a a paso en </a>.  Si necesitas ayuda, por favor, <strong><a href='/help'>contacta con nosotros</a></strong>.",
             "INTRO_WATSONASSISTANT": "El entrenamiento de modelos de aprendizaje automático para proyectos de <span class='mlprojecttype'>texot</span> usa <a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'>watsonx Assistant</a>",
             "INTRO_NUMBERS": "Training machine learning models for <span class='mlprojecttype'>numbers</span> projects does <strong>not</strong> require any API keys",
             "INTRO_SOUNDS": "Training machine learning models for <span class='mlprojecttype'>sound</span> projects does <strong>not</strong> require any API keys",

@@ -1959,7 +1959,7 @@
             "NOTAUTHORISED": "Nincs jogosultságod hozzáférni az osztályod által használt Watson API kulcsokhoz.",
             "MANAGEDCLASS": "Az osztályod által használt API kulcsokat helyetted kezeljük.",
 
-            "HELP_STEPBYSTEP_GUIDE": "Ha nem vagy biztos abban, hogy mit kell itt csinálni, kövesd az <a href='/apikeys-guide'> az alapos ismertetőt </a>. Ha segítségre van szükséged <strong><a style='cursor: pointer;' href='/help'>lépj kapcsolatba</a></strong>.",
+            "HELP_STEPBYSTEP_GUIDE": "Ha nem vagy biztos abban, hogy mit kell itt csinálni, kövesd az <a href='/apikeys-guide'> az alapos ismertetőt </a>. Ha segítségre van szükséged <strong><a href='/help'>lépj kapcsolatba</a></strong>.",
 
             "INTRO_WATSONASSISTANT": "Tanítsd meg a ML modelt <span class='mlprojecttype'>szövegfelismerésre</span> és használj <a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'>Watson Asszisztenst</a>",
             "INTRO_NUMBERS": "Tanítsd meg a ML modelt <span class='mlprojecttype'>számfelismerésre</span> és közben <strong>nincs</strong> szükség API kulcsra",

@@ -1907,7 +1907,7 @@
             "LINK_TO_APIKEYS_GUIDE": "Pokud si nejste jisti, kde je získat, stáhněte si <a href='/apikeys-guide'>průvodce krok za krokem</a>",
             "NOTAUTHORISED": "Nejste oprávněni přistupovat ke klíčům Watson API používaným vaší třídou.",
             "MANAGEDCLASS": "Klíče API používané vaší třídou jsou spravovány za vás.",
-            "HELP_STEPBYSTEP_GUIDE": "Pokud si nejste jisti, jak postupovat, <a href='/apikeys-guide'> postupujte </a> podle tohoto <a href='/apikeys-guide'> průvodce krok za krokem . </a> Pokud byste chtěli s něčím pomoci, <strong><a style='cursor: pointer;' href='/help'>kontaktujte</a></strong> nás.",
+            "HELP_STEPBYSTEP_GUIDE": "Pokud si nejste jisti, jak postupovat, <a href='/apikeys-guide'> postupujte </a> podle tohoto <a href='/apikeys-guide'> průvodce krok za krokem . </a> Pokud byste chtěli s něčím pomoci, <strong><a href='/help'>kontaktujte</a></strong> nás.",
             "INTRO_WATSONASSISTANT": "Trénování modelů strojového učení pro <span class='mlprojecttype'>textové</span> projekty pomocí aplikace <a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'>watsonx Assistant</a>",
             "INTRO_NUMBERS": "Trénování modelů strojového učení pro projekty s <span class='mlprojecttype'>čísly</span> <strong>nevyžaduje žádné</strong> klíče API",
             "INTRO_SOUNDS": "Trénování modelů strojového učení pro <span class='mlprojecttype'>zvukové</span> projekty <strong>nevyžaduje žádné</strong> klíče API",

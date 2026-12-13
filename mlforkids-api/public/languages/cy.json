@@ -1907,7 +1907,7 @@
             "LINK_TO_APIKEYS_GUIDE": "Os nad ydych yn siŵr ble i'w cael, lawrlwythwch y <a href='/apikeys-guide'> canllaw cam wrth gam </a>",
             "NOTAUTHORISED": "Nid oes gennych awdurdod i gael mynediad at yr allweddi API Watson a ddefnyddir gan eich dosbarth.",
             "MANAGEDCLASS": "Mae Allweddi API a ddefnyddir gan eich dosbarth yn cael eu rheoli ar eich rhan.",
-            "HELP_STEPBYSTEP_GUIDE": "Os nad ydych yn siŵr beth i'w wneud yma, dilynwch y <a href='/apikeys-guide'> canllaw cam wrth gam </a>. Os hoffech chi unrhyw help, os gwelwch yn dda <strong><a style='cursor: pointer;' href='/help'>cysylltwch</a></strong>.",
+            "HELP_STEPBYSTEP_GUIDE": "Os nad ydych yn siŵr beth i'w wneud yma, dilynwch y <a href='/apikeys-guide'> canllaw cam wrth gam </a>. Os hoffech chi unrhyw help, os gwelwch yn dda <strong><a href='/help'>cysylltwch</a></strong>.",
             "INTRO_WATSONASSISTANT": "Mae hyfforddi modelau dysgu peiriant ar gyfer prosiectau <span class='mlprojecttype'>testun</span> yn defnyddio <a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'>watsonx Assistant</a>",
             "INTRO_NUMBERS": "<strong>Nid</strong> oes angen allweddi API ar gyfer hyfforddi modelau dysgu peiriant ar gyfer prosiectau <span class='mlprojecttype'>rhifau</span>",
             "INTRO_SOUNDS": "<strong>Nid</strong> oes angen allweddi API ar gyfer hyfforddi modelau dysgu peiriant ar gyfer prosiectau <span class='mlprojecttype'>sain</span> ",

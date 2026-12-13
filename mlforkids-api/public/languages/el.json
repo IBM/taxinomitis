@@ -1907,7 +1907,7 @@
             "LINK_TO_APIKEYS_GUIDE": "If you're not sure where to get them, download the <a href='/apikeys-guide'>step-by-step guide</a>",
             "NOTAUTHORISED": "Δεν έχεις εξουσιοδότηση πρόσβασης στα κλειδιά API του Watson που χρησιμοποιούνται από την τάξη σου.",
             "MANAGEDCLASS": "Τα κλειδιά API που χρησιμοποιούνται από την τάξη σου είναι υπό διαχείριση  για σένα.",
-            "HELP_STEPBYSTEP_GUIDE": "Αν δε νιώθεις σιγουριά για το τι πρέπει να κάνεις εδώ, ακολούθησε τον <a href='/apikeys-guide'>βήμα-προς-βήμα οδηγό</a>. Αν θέλεις βοήθεια, παρακαλώ <strong><a style='cursor: pointer;' href='/help'>επικοινώνησε</a></strong>.",
+            "HELP_STEPBYSTEP_GUIDE": "Αν δε νιώθεις σιγουριά για το τι πρέπει να κάνεις εδώ, ακολούθησε τον <a href='/apikeys-guide'>βήμα-προς-βήμα οδηγό</a>. Αν θέλεις βοήθεια, παρακαλώ <strong><a href='/help'>επικοινώνησε</a></strong>.",
             "INTRO_WATSONASSISTANT": "Η εκπαίδευση μοντέλων μηχανικής μάθησης για έργα <span class='mlprojecttype'>κειμένου</span> χρησιμοποιεί την <a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'>watsonx Assistant</a>",
             "INTRO_NUMBERS": "Η εκπαίδευση μοντέλων μηχανικής μάθησης για έργα <span class='mlprojecttype'>αριθμών</span> <strong>δεν</strong> απαιτεί κλειδιά API",
             "INTRO_SOUNDS": "Η εκπαίδευση μοντέλων μηχανικής μάθησης για έργα <span class='mlprojecttype'>ήχου</span> δεν απαιτεί κανένα κλειδί API",

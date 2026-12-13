@@ -1910,7 +1910,7 @@
       "LINK_TO_APIKEYS_GUIDE": "Եթե վստահ չեք, թե որտեղից կարելի է դրանք ձեռք բերել, ներբեռնեք <a href='/apikeys-guide'>քայլ առ քայլ ուղեցույց</a>",
       "NOTAUTHORISED": "Դուք իրավասու չեք մուտք գործել ձեր դասարանի կողմից օգտագործվող Watson API ստեղները:",
       "MANAGEDCLASS": "Ձեր դասարանի կողմից օգտագործվող API բանալիները կառավարվում են ձեզ համար:",
-      "HELP_STEPBYSTEP_GUIDE": "Եթե վստահ չեք, թե ինչ անել այստեղ, խնդրում ենք հետևել հետևյալին <a href='/apikeys-guide'> քայլ առ քայլ ուղեցույց </a>.  <strong><a style='cursor: pointer;' href='/help'>կապ հաստատել</a></strong>.",
+      "HELP_STEPBYSTEP_GUIDE": "Եթե վստահ չեք, թե ինչ անել այստեղ, խնդրում ենք հետևել հետևյալին <a href='/apikeys-guide'> քայլ առ քայլ ուղեցույց </a>.  <strong><a href='/help'>կապ հաստատել</a></strong>.",
       "INTRO_WATSONASSISTANT": "Մեքենայի ուսուցման մոդելների ուսուցում <span class='mlprojecttype'>տեքստը</span> նախագծերի օգտագործումը <a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'>Ուոթսոնի օգնական</a>",
       "INTRO_NUMBERS": "Մեքենայի ուսուցման մոդելների ուսուցում <span class='mlprojecttype'>թվեր</span> նախագծերն անում է <strong>ոչ</strong> պահանջում են ցանկացած API ստեղն",
       "INTRO_SOUNDS": "Մեքենայի ուսուցման մոդելների ուսուցում <span class='mlprojecttype'>ձայն</span> նախագծերն անում է <strong>ոչ</strong> պահանջում են ցանկացած API ստեղն",

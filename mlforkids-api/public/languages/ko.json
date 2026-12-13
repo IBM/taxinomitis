@@ -1959,7 +1959,7 @@
             "NOTAUTHORISED": "여러분의 교실에서 Watson API keys에 접근할 수 있는 권한이 없습니다.",
             "MANAGEDCLASS": "API Keys가 여러분의 교실에서 관리되고 있습니다.",
 
-            "HELP_STEPBYSTEP_GUIDE": "어떻게 해야 할지 잘 모르겠다면 <a href='/apikeys-guide'> 단계별 가이드 </a> 를 참고하세요. 도움이 필요하다면 <strong><a style='cursor: pointer;' href='/help'>연락</a></strong>하세요.",
+            "HELP_STEPBYSTEP_GUIDE": "어떻게 해야 할지 잘 모르겠다면 <a href='/apikeys-guide'> 단계별 가이드 </a> 를 참고하세요. 도움이 필요하다면 <strong><a href='/help'>연락</a></strong>하세요.",
 
             "INTRO_WATSONASSISTANT": "<span class='mlprojecttype'>text</span> 프로젝트를 <a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'>watsonx Assistant</a>를 사용하여 만들어보세요.",
             "INTRO_NUMBERS": "<span class='mlprojecttype'>숫자</span> 프로젝트를 만들기 위해서는 API keys가 필요하지 <strong>않습니다.</strong>",

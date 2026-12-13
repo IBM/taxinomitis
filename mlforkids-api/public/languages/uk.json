@@ -1960,7 +1960,7 @@
       "NOTAUTHORISED": "Ви не авторизовані для доступу до ключів Watson API, які використовуються вашим класом.",
       "MANAGEDCLASS": "Ключі API, які використовуються вашим класом, підготовлені для вас.",
 
-      "HELP_STEPBYSTEP_GUIDE": "Якщо ви не впевнені, що тут робити, дотримуйтеся <a href='/apikeys-guide'> покрокового посібника </a>. Якщо вам потрібна допомога, будь ласка <strong><a style='cursor: pointer;' href='/help'>зв'язатися</a></strong>.",
+      "HELP_STEPBYSTEP_GUIDE": "Якщо ви не впевнені, що тут робити, дотримуйтеся <a href='/apikeys-guide'> покрокового посібника </a>. Якщо вам потрібна допомога, будь ласка <strong><a href='/help'>зв'язатися</a></strong>.",
 
       "INTRO_WATSONASSISTANT": "Навчання моделей машинного навчання для <span class='mlprojecttype'>текстових</span> проектів використовуючі <a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'>watsonx Assistant</a>",
       "INTRO_NUMBERS": "Навчання моделей машинного навчання для проектів <span class='mlprojecttype'>нумерації</span> зовсім <strong>не</strong> вимагає жодних ключів API",

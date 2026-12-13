@@ -1959,7 +1959,7 @@
             "NOTAUTHORISED": "你無權訪問你的班級使用的Watson API密碼",
             "MANAGEDCLASS": "你正在管理班級使用的API密碼",
 
-            "HELP_STEPBYSTEP_GUIDE": "如果你不確定在這裡要做什麼，請參考<a href='/apikeys-guide'>一步一步的引導教學</a>。如果你需要任何協助，請<strong><a style='cursor: pointer;' href='/help'>與我們聯繫</a></strong>。",
+            "HELP_STEPBYSTEP_GUIDE": "如果你不確定在這裡要做什麼，請參考<a href='/apikeys-guide'>一步一步的引導教學</a>。如果你需要任何協助，請<strong><a href='/help'>與我們聯繫</a></strong>。",
 
             "INTRO_WATSONASSISTANT": "使用<a class='mlprojecttype' href='https://www.ibm.com/products/watsonx-assistant/'>watsonx Assistant</a>來訓練<span class='mlprojecttype'>文字</span>專案的機器學習模型",
             "INTRO_NUMBERS": "<strong>不需要</strong>任何API密碼即可訓練<span class='mlprojecttype'>數字</span>專案的機器學習模型",
