@@ -381,7 +381,7 @@
             return {
                 request : function (httpconfig) {
                     if (isVersionableTemplate(httpconfig.url)) {
-                        httpconfig.url = httpconfig.url + '?v=390';
+                        httpconfig.url = httpconfig.url + '?v=391';
                     }
                     return httpconfig;
                 }
@@ -392,7 +392,7 @@
             .useSanitizeValueStrategy('sanitizeParameters')
             .useStaticFilesLoader({
                 prefix: 'static/languages/',
-                suffix: '.json?v=390'
+                suffix: '.json?v=391'
             })
             .determinePreferredLanguage(function () {
                 var lang = navigator.userLanguage || navigator.language;
