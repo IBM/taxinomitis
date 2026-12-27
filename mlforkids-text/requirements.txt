@@ -14,7 +14,7 @@ cachetools==8.0.2
 
 # encoder
 sentence-transformers==6.3.0
-transformers==5.23.0
+transformers==5.25.0
 tokenizers==0.23.3
 torch==2.15.0
 
