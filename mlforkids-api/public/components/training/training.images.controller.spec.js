@@ -234,6 +234,18 @@ describe('TrainingController - image projects', function () {
             expect(trainingServiceMock.newTrainingData).not.toHaveBeenCalled();
         });
 
+        it('rejects a file: URL to a picture on the student\'s own computer, without adding a placeholder', function () {
+            var vm = createController();
+            $rootScope.$digest();
+
+            vm.addConfirmedTrainingData(' FILE:///home/student/Pictures/cat.jpg', 'cat');
+
+            expect($scope.training.cat.length).toBe(0);
+            expect(trainingServiceMock.newTrainingData).not.toHaveBeenCalled();
+            expect(vm.errors.length).toBe(1);
+            expect(vm.errors[0].message).toContain('pictures from your computer');
+        });
+
     });
 
 

@@ -352,6 +352,11 @@
                 if (!data || data.trim().length === 0) {
                     invalid = true;
                 }
+                else if (data.trim().toLowerCase().indexOf('file:') === 0) {
+                    return displayAlert('errors', 400, {
+                        message : 'You can\'t use pictures from your computer like that. Use pictures that are already online, by copying their web address'
+                    });
+                }
                 else {
                     duplicate = $scope.training[label].some(function (existingitem) {
                         return existingitem.imageurl === data;
