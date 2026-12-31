@@ -166,7 +166,7 @@
     "uuid": "14.0.3"
   },
   "overrides": {
-    "axios": "1.21.1",
+    "axios": "1.23.0",
     "fast-xml-parser": "5.12.1",
     "minimatch@10": "11.0.31",
     "glob@13": "15.0.20"
