@@ -1102,7 +1102,6 @@
         "PYTHON": "اكتب رمز Python لاستخدام نموذج تعلم الآلة",
         "APPINVENTOR": "إنشاء تطبيق  لهاتفك الجوال أو جهازك اللوحي",
         "EDUBLOCKS": "Write Python using a drag and drop coding tool",
-        "REPLIT": "Write Python code in the web browser using replit",
         "COLAB": "Write Python code in the web browser using Google Colab"
     },
     "PYTHON": {
@@ -1113,27 +1112,12 @@
         "NOSOUND": "لا يمكن استخدام Python مع مشاريع الأصوات.",
         "LAUNCH": "شغّل Python في المتصفح",
         "LOCAL": "انسخ الرمز لتشغيله على جهاز الكمبيوتر الخاص بك",
-        "REPLIT": {
-            "TITLE": "Coding in replit",
-            "TIP": "Tip: You have to click on <span class='pythonreplhighlight'>Fork repl</span> to start editing your own copy of the code",
-            "GO": "Go to replit.com"
-        },
         "MODE": {
             "INTRO": "أين تريد كتابة وتشغيل رمز Python الخاص بك؟",
             "BROWSER": "يمكنك القيام بكل شيء في متصفح الويب ، مما يعني أنه لا داعي للقلق بشأن تثبيت أو إعداد Python ، أو أي من وحدات Python الخارجية التي ستحتاجها.",
             "LOCAL": "أو يمكنك نسخ الرمز لتشغيله على جهاز الكمبيوتر الخاص بك. هذا مفيد إذا كانت هناك ملفات محلية ، أو أجهزة مثل كاميرا الويب أو مكبر الصوت ، تريد استخدامها في برنامج Python الخاص بك."
         },
-        "APIKEY_INSTRUCTION": "تحتاج إلى إضافة مفتاح واجهة برمجة التطبيقات API الخاص بك إلى المشروع. افعل ذلك في السطر 6 من القالب.",
-        "APIKEY_WARNING": "تعامل مع هذا الرمز على أنه كلمة مرور وتأكد من إبقائه سراً!",
-        "REPLACE_THIS": "استبدل هذا:",
-        "WITH_THIS": "بهذا:",
-        "UNCOMMENT": "ستحتاج إلى إزالة حرف تعليق # في القالب لاستخدام الوظيفة.",
         "RECOGNIZE": {
-            "INSTRUCTION": "حاول تحديث المثال في السطر 28 من القالب.",
-            "TEXT": {
-                "INTRO": "إذا كنت ترغب في استخدام نموذج تعلم الآلة الخاص بك <span class='strongemphasis'>للتعرف على النص</span> ، يمكنك استخدام وظيفة<code> تصنيف النصوص</code>.",
-                "REPLACE": "حدِّث هذا بالنص الذي تريد أن يتعرف عليه نموذج تعلم الآلة لديك:"
-            },
             "IMAGES": {
                 "INTRO": "إذا كنت ترغب في استخدام نموذج تعلم الآلة الخاص بك <span class='strongemphasis'>للتعرف على الصور</span> ، يمكنك استخدام وظيفة<code> تصنيف الصور</code>.",
                 "REPLACE": "قم بتحديث هذا باستخدام عنوان الويب الخاص بالصورة التي تريد أن يتعرف عليها نموذج التعلم الآلي الخاص بك:"
@@ -1144,10 +1128,6 @@
         },
         "STORE": {
             "ADD": "البيانات التي تريد إضافتها:",
-            "INSTRUCTION": "حاول تحديث المثال في السطر 45 من القالب.",
-            "TEXT": {
-                "INTRO": "إذا كنت ترغب في <span class='strongemphasis'>إضافة أمثلة تدريبية </span>إلى مشروع تعلم الآلة لديك ، يمكنك استخدام وظيفة<code> مخزن النصوص</code>."
-            },
             "NUMBERS": {
                 "INTRO": "إذا كنت ترغب في <span class='strongemphasis'>إضافة أمثلة تدريبية </span>إلى مشروع تعلم الآلة لديك ، يمكنك استخدام وظيفة<code> مخزن الأرقام </code>."
             }

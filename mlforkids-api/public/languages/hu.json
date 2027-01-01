@@ -1111,7 +1111,6 @@
         "PYTHON": "Írj egy Python kódot, és használd a gépi tanulási modelledet.",
         "APPINVENTOR": "Készíts egy mobilapplikációt a telefonodra vagy a tabletedre",
         "EDUBLOCKS": "Write Python using a drag and drop coding tool",
-        "REPLIT": "Write Python code in the web browser using replit",
         "COLAB": "Write Python code in the web browser using Google Colab"
     },
     "PYTHON": {
@@ -1126,32 +1125,13 @@
         "LAUNCH": "Futtasd a Python-t a böngészőben!",
         "LOCAL": "Másold le a kódot, hogy fusson a számítógépeden!",
 
-        "REPLIT": {
-            "TITLE": "Replit-ben kódolva",
-            "TIP": "Tipp: Kattints a <span class='pythonreplhighlight'>Fork</span> ahhoz, hogy elkezdhesd a saját kódod szerkeszteni.",
-            "GO": "Menj a replit.com oldalra!"
-        },
-
         "MODE": {
             "INTRO": "Hová szeretnéd írni és futtatni a Python kódot?",
             "BROWSER": "A webböngészőben mindent megtehetsz, ami azt jelenti, hogy nem kell aggódnod a Python, illetve a szükséges harmadik féltől származó Python modulok telepítése vagy beállítása miatt.",
             "LOCAL": "Vagy lemásolhatod a kódot a saját számítógépeden való futtatáshoz. Ez akkor hasznos, ha vannak helyi fájlok vagy eszközök, például webkamera vagy hangszóró, amelyeket használni szeretnél a Python programban."
         },
 
-        "APIKEY_INSTRUCTION": "Hozzá kell adnod az <span class='strongemphasis'> API kulcsokat</span> a projekthez. Tedd ezt a minta hatodik sorában.",
-        "APIKEY_WARNING": "Kezeld ezt a kódot jelszóként, és ügyelj arra, hogy titokban tartsd!",
-
-        "REPLACE_THIS": "Cseréld le ezt:",
-        "WITH_THIS": "Ezzel:",
-
-        "UNCOMMENT": "A funkció használatához el kell távolítania a # megjegyzés karaktert a mintakódból.",
-
         "RECOGNIZE": {
-            "INSTRUCTION": "Próbáld meg frissíteni a példát a sablon 28. sorában.",
-            "TEXT": {
-                "INTRO": "Ha azt szeretnéd, hogy a gépi tanulási rendszer <span class='strongemphasis'>szöveget ismerjen fel</span>, használhatod a <code>classifyText</code> funkciót.",
-                "REPLACE": "Frissítd ezt azzal a szöveggel, amelyet a gépi tanulási modellel fel szeretnél ismertetni:"
-            },
             "IMAGES": {
                 "INTRO": "Ha azt szeretnéd, hogy a gépi tanulási rendszer <span class='strongemphasis'>képeket ismerjen fel</span>, használhatod a <code>classifyImages</code> funkciót.",
                 "REPLACE": "Frissítsd ezt egy olyan kép webcímével, amelyet szeretnél, hogy a gépi tanulási modell felismerjen:"
@@ -1162,10 +1142,6 @@
         },
         "STORE": {
             "ADD": "Hozzáadni kívánt adatok:",
-            "INSTRUCTION": "Próbáld meg frissíteni a példát a sablon 45. sorában.",
-            "TEXT": {
-                "INTRO": "Ha <span class='strongemphasis'>tanítási adatot szeretnél hozzáadni</span> a gépi tanulási projekthez, használhatod a <code>storeText</code> funkciót."
-            },
             "NUMBERS": {
                 "INTRO": "Ha <span class='strongemphasis'>tanítási adatot szeretnél hozzáadni</span> a gépi tanulási projekthez, használhatod a <code>storeNumbers</code> funkciót."
             }

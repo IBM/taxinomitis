@@ -253,8 +253,7 @@
                     scratch : true,
                     edublocks : true,
                     python : true,
-                    appinventor : true,
-                    replit : true
+                    appinventor : true
                 };
             }
             else if (project.type === 'numbers') {

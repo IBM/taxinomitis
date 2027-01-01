@@ -1103,7 +1103,6 @@
         "PYTHON": "Ecrire du code Python pour utiliser votre modèle d'apprentissage machine",
         "APPINVENTOR": "Créez une application mobile pour votre téléphone ou tablette",
         "EDUBLOCKS": "Write Python using a drag and drop coding tool",
-        "REPLIT": "Write Python code in the web browser using replit",
         "COLAB": "Write Python code in the web browser using Google Colab"
     },
     "PYTHON": {
@@ -1114,27 +1113,12 @@
         "NOSOUND": "Python ne peut pas être utilisé avec des projets sonores.",
         "LAUNCH": "Lancer Python dans le navigateur",
         "LOCAL": "Copiez le code à exécuter sur votre ordinateur",
-        "REPLIT": {
-            "TITLE": "Coding in replit",
-            "TIP": "Tip: You have to click on <span class='pythonreplhighlight'>Fork repl</span> to start editing your own copy of the code",
-            "GO": "Go to replit.com"
-        },
         "MODE": {
             "INTRO": "Où souhaitez-vous écrire et exécuter votre code Python ?",
             "BROWSER": "Vous pouvez tout faire dans le navigateur web, ce qui signifie que vous n'avez pas à vous soucier de l'installation ou de la configuration de Python, ou de tout autre module Python tiers dont vous aurez besoin.",
             "LOCAL": "Vous pouvez également copier le code pour l'exécuter sur votre propre ordinateur. C'est utile si vous souhaitez utiliser des fichiers locaux ou des dispositifs tels qu'une webcam ou un haut-parleur dans votre programme Python."
         },
-        "APIKEY_INSTRUCTION": "Vous devez <span class='strongemphasis'>ajouter votre clé API</span> au projet. Faites-le sur la ligne 6 du modèle.",
-        "APIKEY_WARNING": "Traitez ce code comme un mot de passe et veillez à le garder secret !",
-        "REPLACE_THIS": "Remplacez ceci :",
-        "WITH_THIS": "avec cela :",
-        "UNCOMMENT": "Vous devrez supprimer un caractère # de commentaire dans le modèle pour utiliser la fonction.",
         "RECOGNIZE": {
-            "INSTRUCTION": "Essayez de mettre à jour l'exemple à la ligne 28 du modèle.",
-            "TEXT": {
-                "INTRO": "Si vous souhaitez utiliser votre modèle d'apprentissage machine pour <span class='strongemphasis'>reconnaître du texte</span>, vous pouvez utiliser la fonction <code>classifyText</code>.",
-                "REPLACE": "Mettez-le à jour avec le texte que vous voulez que votre modèle d'apprentissage machine reconnaisse :"
-            },
             "IMAGES": {
                 "INTRO": "Si vous souhaitez utiliser votre modèle d'apprentissage machine pour <span class='strongemphasis'>reconnaître des images</span>, vous pouvez utiliser la fonction <code>classifyImages</code>.",
                 "REPLACE": "Mettez à jour l'adresse Internet pour obtenir une image que vous voulez faire reconnaître par votre modèle d'apprentissage machine :"
@@ -1145,10 +1129,6 @@
         },
         "STORE": {
             "ADD": "Les données que vous souhaitez ajouter :",
-            "INSTRUCTION": "Essayez de mettre à jour l'exemple à la ligne 45 du modèle.",
-            "TEXT": {
-                "INTRO": "Si vous souhaitez <span class='strongemphasis'>ajouter des exemples d’entraînement</span> à votre projet d'apprentissage machine, vous pouvez utiliser la fonction <code>storeText</code>."
-            },
             "NUMBERS": {
                 "INTRO": "Si vous souhaitez <span class='strongemphasis'>ajouter des exemples d’entraînement</span> à votre projet d'apprentissage machine, vous pouvez utiliser la fonction <code>storeNumbers</code>."
             }

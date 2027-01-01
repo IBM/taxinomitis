@@ -1111,7 +1111,6 @@
         "PYTHON": "寫一些Python程式碼來使用你的機器學習模型",
         "APPINVENTOR": "製作一個手機APP給你的手機或平板使用",
         "EDUBLOCKS": "Write Python using a drag and drop coding tool",
-        "REPLIT": "Write Python code in the web browser using replit",
         "COLAB": "Write Python code in the web browser using Google Colab"
     },
     "PYTHON": {
@@ -1126,32 +1125,13 @@
         "LAUNCH": "在瀏覽器中執行Python",
         "LOCAL": "複製程式碼到你的電腦上執行",
 
-        "REPLIT": {
-            "TITLE": "Coding in replit",
-            "TIP": "Tip: You have to click on <span class='pythonreplhighlight'>Fork repl</span> to start editing your own copy of the code",
-            "GO": "Go to replit.com"
-        },
-
         "MODE": {
             "INTRO": "你想要在哪裡編寫和執行Python程式碼？",
             "BROWSER": "你可以在瀏覽器中進行所有操作！這代表你不需要擔心安裝或設定Python，包含任何第三方的Python模組。",
             "LOCAL": "或是你可以複製程式碼到你的電腦上執行。 如果你要在Python程式中使用電腦裡的文件或設備，例如網絡攝影機或音響時，這會非常有幫助。"
         },
 
-        "APIKEY_INSTRUCTION": "你需要<span class='strongemphasis'>加入你的API密碼</span>到專案中。請加入在範例中的第6行。",
-        "APIKEY_WARNING": "將這些程式碼當成密碼來保護，不要隨意告訴其他人哦！",
-
-        "REPLACE_THIS": "將這行程式：",
-        "WITH_THIS": "替換成這行程式：",
-
-        "UNCOMMENT": "你需要將範例中的一個符號#刪除，才能使用這項函式。",
-
         "RECOGNIZE": {
-            "INSTRUCTION": "試著更新範例中的第28行程式",
-            "TEXT": {
-                "INTRO": "如果你想要使用你的機器學習模型來<span class='strongemphasis'>辨識文字</span>，你可以使用<code>classifyText</code>函式。",
-                "REPLACE": "將這行程式的文字換成你希望機器學習模型辨識的文字："
-            },
             "IMAGES": {
                 "INTRO": "如果你想要使用你的機器學習模型來<span class='strongemphasis'>辨識圖片</span>，你可以使用<code>classifyImages</code>函式。",
                 "REPLACE": "將這行程式的圖片網址換成你希望機器學習模型辨識的圖片網址："
@@ -1162,10 +1142,6 @@
         },
         "STORE": {
             "ADD": "你想要新增的資料：",
-            "INSTRUCTION": "試著更新範例中的第45行程式",
-            "TEXT": {
-                "INTRO": "如果你想要<span class='strongemphasis'>新增訓練的資料</span>到你的機器學習專案中，你可以使用<code>storeText</code>函式"
-            },
             "NUMBERS": {
                 "INTRO": "如果你想要<span class='strongemphasis'>新增訓練的資料</span>到你的機器學習專案中，你可以使用<code>storeNumbers</code>函式"
             }

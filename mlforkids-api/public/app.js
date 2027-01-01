@@ -234,12 +234,6 @@
                 templateUrl: 'static/components/colab/colab.html',
                 controllerAs: 'vm'
             })
-            .state('mlproject_replit', {
-                url: '/mlproject/:userId/:projectId/replit',
-                controller: 'ReplitController',
-                templateUrl: 'static/components/replit/replit.html',
-                controllerAs: 'vm'
-            })
             .state('mlproject_python_text', {
                 url: '/mlproject/:userId/:projectId/pythontext',
                 controller: 'PythonTextController',
@@ -381,7 +375,7 @@
             return {
                 request : function (httpconfig) {
                     if (isVersionableTemplate(httpconfig.url)) {
-                        httpconfig.url = httpconfig.url + '?v=392';
+                        httpconfig.url = httpconfig.url + '?v=393';
                     }
                     return httpconfig;
                 }
@@ -392,7 +386,7 @@
             .useSanitizeValueStrategy('sanitizeParameters')
             .useStaticFilesLoader({
                 prefix: 'static/languages/',
-                suffix: '.json?v=392'
+                suffix: '.json?v=393'
             })
             .determinePreferredLanguage(function () {
                 var lang = navigator.userLanguage || navigator.language;

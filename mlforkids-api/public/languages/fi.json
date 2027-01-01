@@ -1113,7 +1113,6 @@
         "PYTHON": "Kirjoita Python-koodia, joka käyttää koneoppimismalliasi",
         "APPINVENTOR": "Tee mobiilisovellus puhelimelle tai tabletille",
         "EDUBLOCKS": "Kirjoita Pythonia vetämällä ja pudottamalla ohjelmointilohkoja",
-        "REPLIT": "Kirjoita Python-koodia selaimessa replitin avulla",
         "COLAB": "Kirjoita Python-koodia selaimessa Google Colabin avulla"
     },
     "PYTHON": {
@@ -1128,32 +1127,13 @@
         "LAUNCH": "Suorita Pythonia selaimessa",
         "LOCAL": "Kopioi koodi omalla tietokoneellasi suoritettavaksi",
 
-        "REPLIT": {
-            "TITLE": "Ohjelmointi replitissä",
-            "TIP": "Vinkki: aloita oman koodikopiosi muokkaaminen napsauttamalla <span class='pythonreplhighlight'>Fork repl</span>",
-            "GO": "Siirry replit.comiin"
-        },
-
         "MODE": {
             "INTRO": "Missä haluat kirjoittaa ja suorittaa Python-koodisi?",
             "BROWSER": "Voit tehdä kaiken selaimessa, jolloin sinun ei tarvitse asentaa tai määrittää Pythonia tai tarvitsemiasi kolmannen osapuolen Python-moduuleja.",
             "LOCAL": "Voit myös kopioida koodin omalle tietokoneellesi suoritettavaksi. Tämä on hyödyllistä, jos haluat käyttää Python-ohjelmassasi paikallisia tiedostoja tai laitteita, kuten web-kameraa tai kaiutinta."
         },
 
-        "APIKEY_INSTRUCTION": "Sinun täytyy <span class='strongemphasis'>lisätä API-avaimesi</span> projektiin. Tee se mallipohjan rivillä 6.",
-        "APIKEY_WARNING": "Käsittele tätä koodia kuten salasanaa ja pidä se salassa!",
-
-        "REPLACE_THIS": "Korvaa tämä:",
-        "WITH_THIS": "tällä:",
-
-        "UNCOMMENT": "Jotta voit käyttää funktiota, poista mallipohjasta kommenttimerkki #.",
-
         "RECOGNIZE": {
-            "INSTRUCTION": "Kokeile muokata mallipohjan rivillä 28 olevaa esimerkkiä.",
-            "TEXT": {
-                "INTRO": "Jos haluat käyttää koneoppimismalliasi <span class='strongemphasis'>tekstin tunnistamiseen</span>, voit käyttää <code>classifyText</code>-funktiota.",
-                "REPLACE": "Korvaa tämä tekstillä, jonka haluat koneoppimismallisi tunnistavan:"
-            },
             "IMAGES": {
                 "INTRO": "Jos haluat käyttää koneoppimismalliasi <span class='strongemphasis'>kuvien tunnistamiseen</span>, voit käyttää <code>classifyImages</code>-funktiota.",
                 "REPLACE": "Korvaa tämä sellaisen kuvan verkko-osoitteella, jonka haluat koneoppimismallisi tunnistavan:"
@@ -1164,10 +1144,6 @@
         },
         "STORE": {
             "ADD": "Lisättävä data:",
-            "INSTRUCTION": "Kokeile muokata mallipohjan rivillä 45 olevaa esimerkkiä.",
-            "TEXT": {
-                "INTRO": "Jos haluat <span class='strongemphasis'>lisätä opetusesimerkkejä</span> koneoppimisprojektiisi, voit käyttää <code>storeText</code>-funktiota."
-            },
             "NUMBERS": {
                 "INTRO": "Jos haluat <span class='strongemphasis'>lisätä opetusesimerkkejä</span> koneoppimisprojektiisi, voit käyttää <code>storeNumbers</code>-funktiota."
             }

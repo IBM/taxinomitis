@@ -1112,7 +1112,6 @@
         "PYTHON": "Escreve código em Phython para usar o teu modelo de machine learning",
         "APPINVENTOR": "Cria uma aplicação móvel para o teu telemóvel ou tablet",
         "EDUBLOCKS": "Escreve Python usando uma ferramenta de arrastar e largar",
-        "REPLIT": "Escreve código em Python no teu navegador web com replit",
         "COLAB": "Escreve código em Python no teu navegador web com Google Colab"
     },
     "PYTHON": {
@@ -1127,32 +1126,13 @@
         "LAUNCH": "Executa Python no navegador",
         "LOCAL": "Copia código para executar no teu computador",
 
-        "REPLIT": {
-            "TITLE": "Programar no replit",
-            "TIP": "Dica: Tens de clicar em <span class='pythonreplhighlight'>Fork repl</span> para começar a editar a tua própria cópia do código.",
-            "GO": "Acede a replit.com"
-        },
-
         "MODE": {
             "INTRO": "Onde gostarias de escrever e executar o teu código Python?",
             "BROWSER": "Podes fazer tudo no navegador web, o que significa que não precisas de te preocupar em instalar ou configurar o Python, nem qualquer um dos módulos Python de terceiros de que vais precisar.",
             "LOCAL": "Ou podes copiar o código para executar no teu próprio computador. Isto é útil se houver ficheiros locais ou dispositivos como uma câmera web ou altifalante que queiras usar no teu programa Python."
         },
 
-        "APIKEY_INSTRUCTION": "Precisas <span class='strongemphasis'>adicionar a tua chave API</span> ao projeto. Faz isso na linha 6 do template.",
-        "APIKEY_WARNING": "Trata este código como uma palavra-passe e certifica-te que o manténs em segredo!",
-
-        "REPLACE_THIS": "Substituí isto:",
-        "WITH_THIS": "com isto:",
-
-        "UNCOMMENT": "Vais precisar de remover o caractere # de comentário no template para usar a função.",
-
         "RECOGNIZE": {
-            "INSTRUCTION": "Tenta atualizar o exemplo na linha 28 do template.",
-            "TEXT": {
-                "INTRO": "Se quiseres usar o teu modelo de machine learning para <span class='strongemphasis'>reconhecer texto</span>, podes usar a função <code>classifyText</code>.",
-                "REPLACE": "Atualiza isto com o texto que pretendes que o teu modelo de machine learning reconheça:"
-            },
             "IMAGES": {
                 "INTRO": "Se quiseres usar o teu modelo de machine learning para <span class='strongemphasis'>reconhecer imagens</span>, podes usar a função <code>classifyImages</code>.",
                 "REPLACE": "Atualiza isto com o endereço web da imagem que pretendes que o teu modelo de machine learning reconheça:"
@@ -1163,10 +1143,6 @@
         },
         "STORE": {
             "ADD": "Dados que queres adicionar:",
-            "INSTRUCTION": "Tenta atualizar o exemplo na linha 45 do template.",
-            "TEXT": {
-                "INTRO": "Se quiseres <span class='strongemphasis'>adicionar exemplos de treino</span> ao teu projeto de machine learning, podes usar a função <code>storeText</code>."
-            },
             "NUMBERS": {
                 "INTRO": "Se quiseres <span class='strongemphasis'>adicionar exemplos de treino</span>ao teu projeto de machine learning, podes usar a função <code>storeNumbers</code>."
             }

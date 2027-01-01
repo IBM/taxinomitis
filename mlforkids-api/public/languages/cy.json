@@ -1102,7 +1102,6 @@
         "PYTHON": "Ysgrifennwch god Python i ddefnyddio'ch model dysgu peiriant",
         "APPINVENTOR": "Creu ap symudol ar gyfer eich ffôn neu dabled",
         "EDUBLOCKS": "Write Python using a drag and drop coding tool",
-        "REPLIT": "Write Python code in the web browser using replit",
         "COLAB": "Write Python code in the web browser using Google Colab"
     },
     "PYTHON": {
@@ -1113,27 +1112,12 @@
         "NOSOUND": "Ni ellir defnyddio Python gyda phrosiectau synau.",
         "LAUNCH": "Rhedeg Python yn y porwr",
         "LOCAL": "Copi cod i'w redeg ar eich cyfrifiadur",
-        "REPLIT": {
-            "TITLE": "Coding in replit",
-            "TIP": "Tip: You have to click on <span class='pythonreplhighlight'>Fork repl</span> to start editing your own copy of the code",
-            "GO": "Go to replit.com"
-        },
         "MODE": {
             "INTRO": "Ble hoffech chi ysgrifennu a rhedeg eich cod Python?",
             "BROWSER": "Gallwch chi wneud popeth yn y porwr gwe, sy'n golygu nad oes angen i chi boeni am osod neu sefydlu Python, neu unrhyw un o'r modiwlau Python trydydd parti y bydd eu hangen arnoch chi.",
             "LOCAL": "Neu gallwch chi gopïo'r cod i redeg ar eich cyfrifiadur eich hun. Mae hyn yn ddefnyddiol os oes ffeiliau lleol, neu ddyfeisiau fel gwe-gamera neu siaradwr, yr ydych am eu defnyddio yn eich rhaglen Python."
         },
-        "APIKEY_INSTRUCTION": "Mae angen i chi <span class='strongemphasis'>ychwanegu eich allwedd API</span> i'r prosiect. Gwnewch hynny ar linell 6 y templed.",
-        "APIKEY_WARNING": "Trin y cod hwn fel cyfrinair a gwnewch yn siŵr eich bod yn ei gadw'n gyfrinachol!",
-        "REPLACE_THIS": "Amnewid hyn:",
-        "WITH_THIS": "gyda hyn:",
-        "UNCOMMENT": "Bydd angen i chi dynnu symbol # sylwad yn y templed i ddefnyddio'r ffwythiant.",
         "RECOGNIZE": {
-            "INSTRUCTION": "Ceisiwch ddiweddaru'r enghraifft ar linell 28 o'r templed.",
-            "TEXT": {
-                "INTRO": "Os ydych chi am ddefnyddio'ch model dysgu peiriant i <span class='strongemphasis'>adnabod testun</span>, gallwch ddefnyddio'r ffwythiant <code>classifyText</code>.",
-                "REPLACE": "Diweddarwch hyn gyda'r testun rydych chi am i'ch model dysgu peiriant ei gydnabod:"
-            },
             "IMAGES": {
                 "INTRO": "Os ydych chi am ddefnyddio'ch model dysgu peiriant i <span class='strongemphasis'>adnabod delweddau</span>, gallwch ddefnyddio'r ffwythiant <code>classifyImages</code>.",
                 "REPLACE": "Diweddarwch hwn gyda'r cyfeiriad gwe i gael llun rydych chi am i'ch model dysgu peiriant ei gydnabod:"
@@ -1144,10 +1128,6 @@
         },
         "STORE": {
             "ADD": "Data rydych chi am ei ychwanegu:",
-            "INSTRUCTION": "Ceisiwch ddiweddaru'r enghraifft ar linell 45 o'r templed.",
-            "TEXT": {
-                "INTRO": "Os ydych chi am <span class ='strongemphasis'>ychwanegu enghreifftiau hyfforddi</span> at eich prosiect dysgu peiriant, gallwch ddefnyddio'r ffwythiant <code>storeText</code>."
-            },
             "NUMBERS": {
                 "INTRO": "Os ydych chi am <span class='strongemphasis'>ychwanegu enghreifftiau hyfforddi</span> at eich prosiect dysgu peiriant, gallwch ddefnyddio'r ffwythiant <code>storeNumbers</code>."
             }

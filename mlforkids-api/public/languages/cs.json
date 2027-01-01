@@ -1102,7 +1102,6 @@
         "PYTHON": "Napište kód Pythonu pro použití modelu strojového učení",
         "APPINVENTOR": "Vytvoření mobilní aplikace pro telefon nebo tablet",
         "EDUBLOCKS": "Psaní v jazyce Python pomocí kódovacího nástroje typu drag and drop",
-        "REPLIT": "Write Python code in the web browser using replit",
         "COLAB": "Write Python code in the web browser using Google Colab"
     },
     "PYTHON": {
@@ -1113,27 +1112,12 @@
         "NOSOUND": "Python nelze použít v projektech se zvuky.",
         "LAUNCH": "Spuštění jazyka Python v prohlížeči",
         "LOCAL": "Zkopírujte kód pro spuštění v počítači",
-        "REPLIT": {
-            "TITLE": "Kódování v systému replit",
-            "TIP": "Tip: Chcete-li začít upravovat vlastní kopii kódu, musíte kliknout na <span class='pythonreplhighlight'>Fork repl</span> ",
-            "GO": "Přejít na stránku replit.com"
-        },
         "MODE": {
             "INTRO": "Kde byste chtěli psát a spouštět svůj kód v jazyce Python?",
             "BROWSER": "Vše můžete provádět ve webovém prohlížeči, což znamená, že se nemusíte starat o instalaci nebo nastavení Pythonu nebo modulů Pythonu třetích stran, které budete potřebovat.",
             "LOCAL": "Nebo si můžete kód zkopírovat a spustit jej ve svém počítači. To je užitečné, pokud máte k dispozici místní soubory nebo zařízení, jako je webová kamera nebo reproduktor, které chcete použít v programu Python."
         },
-        "APIKEY_INSTRUCTION": "Do projektu je třeba <span class='strongemphasis'>přidat klíč API</span>. To proveďte na řádku 6 šablony.",
-        "APIKEY_WARNING": "Zacházejte s tímto kódem jako s heslem a dbejte na jeho utajení!",
-        "REPLACE_THIS": "Nahraďte toto:",
-        "WITH_THIS": "s tímto:",
-        "UNCOMMENT": "Chcete-li funkci používat, musíte ze šablony odstranit znak #.",
         "RECOGNIZE": {
-            "INSTRUCTION": "Zkuste aktualizovat příklad na řádku 28 šablony.",
-            "TEXT": {
-                "INTRO": "Pokud chcete použít model strojového učení k <span class='strongemphasis'>rozpoznávání textu</span>, můžete použít funkci <code>classifyText</code>.",
-                "REPLACE": "Aktualizujte ji textem, který má váš model strojového učení rozpoznat:"
-            },
             "IMAGES": {
                 "INTRO": "Pokud chcete použít model strojového učení k <span class='strongemphasis'>rozpoznávání obrázků</span>, můžete použít funkci <code>classifyImages</code>.",
                 "REPLACE": "Aktualizujte ji webovou adresou obrázku, který má váš model strojového učení rozpoznat:"
@@ -1144,10 +1128,6 @@
         },
         "STORE": {
             "ADD": "Údaje, které chcete přidat:",
-            "INSTRUCTION": "Zkuste aktualizovat příklad na řádku 45 šablony.",
-            "TEXT": {
-                "INTRO": "Pokud chcete <span class='strongemphasis'>do</span> projektu strojového učení <span class='strongemphasis'>přidat trénovací příklady</span>, můžete použít funkci <code>storeText</code>."
-            },
             "NUMBERS": {
                 "INTRO": "Pokud chcete <span class='strongemphasis'>do</span> projektu strojového učení <span class='strongemphasis'>přidat trénovací příklady</span>, můžete použít funkci <code>storeNumbers</code>."
             }

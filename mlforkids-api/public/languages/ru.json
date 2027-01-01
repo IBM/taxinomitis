@@ -1102,7 +1102,6 @@
         "PYTHON": "Напишите код на Python для того, чтобы использовать вашу модель машинного обучения",
         "APPINVENTOR": "Создайте мобильное приложение для своего телефона или планшета",
         "EDUBLOCKS": "Write Python using a drag and drop coding tool",
-        "REPLIT": "Write Python code in the web browser using replit",
         "COLAB": "Write Python code in the web browser using Google Colab"
     },
     "PYTHON": {
@@ -1113,27 +1112,12 @@
         "NOSOUND": "Python cannot be used with sounds projects.",
         "LAUNCH": "Run Python in the browser",
         "LOCAL": "Copy code to run on your computer",
-        "REPLIT": {
-            "TITLE": "Код в replit",
-            "TIP": "Совет: Нажмите на <span class='pythonreplhighlight'>Fork repl</span> чтобы начать работать с копией кода",
-            "GO": "Открыть replit.com"
-        },
         "MODE": {
             "INTRO": "Где бы Вы хотели редактировать и запускать код на Питоне?",
             "BROWSER": "Используя интернет браузер не нужно беспокоиться об установке и настройке Питон или модулей для него.",
             "LOCAL": "Или можно скопировать код на свой компьютер. Это удобно при использовании локальных файлов или устройств типа веб-камеры. Нужно установить редактор для Питон."
         },
-        "APIKEY_INSTRUCTION": "You need to <span class='strongemphasis'>add your API key</span> to the project. Do that on line 6 of the template.",
-        "APIKEY_WARNING": "Treat this code like a password and make sure that you keep it secret!",
-        "REPLACE_THIS": "Replace this:",
-        "WITH_THIS": "with this:",
-        "UNCOMMENT": "You will need to remove a comment # character in the template to use the function.",
         "RECOGNIZE": {
-            "INSTRUCTION": "Try updating the example on line 28 of the template.",
-            "TEXT": {
-                "INTRO": "If you want to use your machine learning model to <span class='strongemphasis'>recognize text</span>, you can use the <code>classifyText</code> function.",
-                "REPLACE": "Update this with the text you want your machine learning model to recognize:"
-            },
             "IMAGES": {
                 "INTRO": "If you want to use your machine learning model to <span class='strongemphasis'>recognize images</span>, you can use the <code>classifyImages</code> function.",
                 "REPLACE": "Update this with the web address for a picture you want your machine learning model to recognize:"
@@ -1144,10 +1128,6 @@
         },
         "STORE": {
             "ADD": "Data you want to add:",
-            "INSTRUCTION": "Try updating the example on line 45 of the template.",
-            "TEXT": {
-                "INTRO": "If you want to <span class='strongemphasis'>add training examples</span> to your machine learning project, you can use the <code>storeText</code> function."
-            },
             "NUMBERS": {
                 "INTRO": "If you want to <span class='strongemphasis'>add training examples</span> to your machine learning project, you can use the <code>storeNumbers</code> function."
             }

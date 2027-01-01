@@ -573,7 +573,7 @@ describe('projectsService', function () {
 
         it('offers every integration for text projects', function () {
             expect(projectsService.supportedMakes({ type : 'text' })).toEqual({
-                scratch : true, edublocks : true, python : true, appinventor : true, replit : true
+                scratch : true, edublocks : true, python : true, appinventor : true
             });
         });
 

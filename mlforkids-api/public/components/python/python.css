@@ -1,7 +1,4 @@
-.modelguidance .strongemphasis {
-    font-weight: bold;
-    color: #3078b4;
-}
+/* styles shared by the Python, Colab and EduBlocks pages */
 
 .pythoncodebox {
     font-size: 0.7em;
@@ -83,10 +80,6 @@
 
 .python-select-field {
     height: 24px;
-}
-
-.pythoncodebox-spaced {
-    margin-bottom: 10px;
 }
 
 .python-alert-container {
