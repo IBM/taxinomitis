@@ -1,7 +1,7 @@
 # Python 3.11 works best
 numpy==2.4.6
-pillow==13.0.0
-scipy==1.17.0
-tensorflow==2.20.0
+pillow==13.1.0
+scipy==1.17.1
+tensorflow==2.22.1
 tensorflow-hub==0.16.1
-tf_keras==2.20.1
+tf_keras==2.22.0
